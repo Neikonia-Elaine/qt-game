@@ -1,0 +1,14 @@
+[
+    {
+        "date_of_birth": "2000-01-01",
+        "password": "123",
+        "score": 0,
+        "user_name": "kkk"
+    },
+    {
+        "date_of_birth": "2000-01-01",
+        "password": "123",
+        "score": 0,
+        "user_name": "fff"
+    }
+]
